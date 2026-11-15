@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "trusted": [
+    {
+      "name": "AutoHotkey64.exe",
+      "path": "C:\\Program Files\\AutoHotkey\\v2\\AutoHotkey64.exe",
+      "sha256": "<fill in with: python main.py allow --pid <PID>>",
+      "note": "Verified hotkey utility"
+    },
+    {
+      "name": "nvda.exe",
+      "path": "C:\\Program Files (x86)\\NVDA\\nvda.exe",
+      "note": "Screen reader (path-only match)"
+    }
+  ]
+}

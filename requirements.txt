@@ -1,0 +1,5 @@
+psutil>=5.9.0
+rich>=13.0.0
+# Optional but recommended on Windows: enables PE import-table inspection
+# (SetWindowsHookEx, GetAsyncKeyState, RegisterRawInputDevices, ...)
+pefile>=2023.2.7; sys_platform == "win32"

@@ -1,0 +1,9 @@
+@"
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+allowlist.json
+*report*.json
+test_*.json
+"@ | Out-File -FilePath .gitignore -Encoding utf8
